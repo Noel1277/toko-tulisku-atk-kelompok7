@@ -231,6 +231,26 @@ main {
     line-height: 1.6;
 }
 
+/* Back-to-home button styling */
+.back-to-home-button {
+    text-align: center;
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    background-color: #b6693b;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect on back-to-home-button */
+.back-to-home-button:hover {
+    background-color: #914924;
+}
+
+
 
 /* back to top button */
 /* Creates a Fixed Button at the Bottom-Right Corner to return to the Top */
