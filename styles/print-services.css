@@ -5,10 +5,11 @@ body{
 
 /* Hero Banner Image Styling */
 .print-hero {
-    background-image: url('../assets/images/hero/print-services-banner.png');
+    background-image: url('../assets/images/hero/print-services-banner.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    background-position: center 75%;
     min-height: 350px;
     display: flex;
     align-items: center;
