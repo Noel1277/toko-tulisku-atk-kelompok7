@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F0E6;
+    color: #443A33;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.school-bundles-hero {
+    min-height: 350px;
+    background-image: url('../assets/images/hero/school-bundles-banner.jpg');
+    background-size: cover;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.school-bundles-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(62, 62, 59, 0.2);
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 450px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #FAF4EE;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    background-color: #3d3d3b;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: #FAF4EE;
+    font-size: 20px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.first-package,
+.second-package {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 30px;
+    align-items: start; 
+    background-color: #3d3d3b;
+    color: white;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.first-package:hover,
+.second-package:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.first-package {
+    grid-template-areas: "left image";
+}
+
+.first-package .left-section {
+    grid-area: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.first-package .bundle-image { 
+    grid-area: image; 
+}
+
+.second-package {
+    grid-template-areas: "image right";
+}
+
+.second-package .bundle-image { 
+    grid-area: image; 
+}
+
+.second-package .right-section {
+    grid-area: right;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.first-package h3,
+.second-package h3 {
+    font-size: 28px;
+    background-color: #9c6c44;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    display: inline-block;
+    width: fit-content;
+    margin-bottom: 2px;
+}
+
+.bundle-list ul {
+    list-style: none;
+    background-color: #FAF4EE;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #E6D5C3;
+}
+
+.bundle-list li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #3d3d3b;
+}
+
+.bundle-list li i {
+    color: #9c6c44;
+}
+
+.bundle-image {
+    display: flex;
+    justify-content: center;
+}
+
+.bundle-image img {
+    width: 90%;
+    max-height: 420px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.more-button a {
+    display: inline-block;
+    background-color: #9c6c44;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.more-button a:hover {
+    background-color: #825837;
+}
+
+.why-section {
+    padding: 20px;
+    background-color: #95978a;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.why-section h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.why-grid {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.why-card {
+    flex: 1 1 200px;
+    padding: 35px 20px;
+    background-color: #3d3d3b;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s ease;
+    color: white;
+}
+
+.why-card:hover {
+    transform: translateY(-5px);
+}
+
+.why-card i {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.why-title {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.why-desc {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Back-to-home button styling */
+.back-to-home-button {
+    text-align: center;
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    background-color: #b6693b;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect on back-to-home-button */
+.back-to-home-button:hover {
+    background-color: #914924;
+}
+
+/* back to top button */
+/* Creates a Fixed Button at the Bottom-Right Corner to return to the Top */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 120px;
+    height: 40px;
+    background-color: #333333; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px; 
+    font-weight: bold;
+    border-radius: 3px;
+    text-decoration: none;
+    z-index: 999;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.back-to-top:hover {
+    transform: translateY(-4px);
+}

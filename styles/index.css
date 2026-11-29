@@ -153,3 +153,6 @@
 .ajakan a:hover {
     background-color: #914924;
 }
+body {
+    padding-top: 107px;
+}

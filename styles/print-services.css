@@ -1,0 +1,364 @@
+/* Page font settings for body */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hero Banner Image Styling */
+.print-hero {
+    background-image: url('../assets/images/hero/print-services-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: center 75%;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    color: #FFFFFF;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Hero Overlay that Uses ::before to Create a half-Transparent Layer Over the Banner Image so the text Pops */
+.print-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(62, 62, 59, 0.6);
+    z-index: 1;
+}
+
+
+/* Adjust and style the text or elements inside */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 0 100px;
+    text-align: left;
+}
+
+/* Title Styling for hero */
+.section-title {
+    font-family: Arial, sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #FFFFFF;
+    line-height: 1.2;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+
+
+/* Main header store description styling */
+.section-desc {
+    font-family: Arial, sans-serif;
+    text-align: justify;
+    font-size: 16px;
+    color: #FFFFFF;
+    line-height: 1.5;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Sets Spacing and Layout of the Main Section. */
+.main-service {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Styles and Centers the Main Heading of Each Service Section. */
+.service-title {
+    text-align: center;
+    font-size: 28px;
+    color: #3d3d3b; 
+    margin: 50px 30px 10px 30px;
+}
+
+/* Description Styling for each sections */
+.service-subtitle {
+    text-align: center;
+    line-height: 1.5;
+
+}
+
+/* Custom color styling for title and subtitle on Section 2 */
+#special-service-title { 
+    padding-top: 20px;
+    color: white;
+}
+
+
+#special-service-subtitle { 
+    color: white;
+}
+
+/* Arranges the Three Printing Service into one row */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+}
+
+/* Styles the cards for three printing services */
+.service-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #3d3d3b; 
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 40px;
+    margin: 0 20px;
+    text-decoration: none;
+    color: #f3efe4;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+
+/* Hover effect for the printing services with shadow */
+.service-card:hover {
+    transform: translateY(-6px);  
+    box-shadow: 0 8px 20px rgba(62, 62, 59, 0.15);
+}
+
+
+/* Styles the Title Inside Each Service Card */
+.service-card h3 {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+
+/* Styles the Descriptive Text Inside Each Service Card. */
+.service-card p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Section 2 */
+/* Background and Layout styling */
+.info-section {
+    margin-top: 50px;
+    background-color: #95978a; 
+    padding: 0px 40px 40px 40px;
+}
+
+/* Arranges the Five Paper Size and Material info into one row */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 35px;
+    margin-top: 25px;
+}
+
+/* each card styling for section 2 */
+.info-card {
+    min-height: 300px;
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #cccccb;
+    box-shadow: 0 4px 10px rgba(32, 32, 30, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Hover effect for each card with border */
+.info-card:hover {
+    transform: translateY(-6px);
+    border-color: #3d3d3b; 
+}
+
+/* Each Title with Paper Size and Material Details styling */
+.info-card h3 {
+    font-family: Arial, sans-serif;
+    color: #3d3d3b; 
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* Each description with Paper Size and Material Details styling */
+.info-card p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+/* Section 3 */
+/* Styles the File Requirements Section  */
+.requirements-box {
+    margin-top: 40px;
+    background-color: #FFFFFF;
+    padding: 5px 35px 35px 35px;
+    border-radius: 12px;
+    border: 1px solid #D5D0C5;
+    margin-bottom: 40px;
+}
+
+/* Styles the Title of the File Requirements Section */
+.requirements-box h2 {
+    font-family: Arial, sans-serif;
+    color: #3d3d3b;
+    margin-bottom: 30px;
+}
+
+/* Styles the list of the File Requirements Section */
+.requirements-box ul {
+    padding-left: 20px;
+    font-family: Arial, sans-serif;
+    color: #3d3d3b;
+    line-height: 1.6;
+    list-style: square;
+}
+
+/* Set some spacing in the list */
+.requirements-box li {
+    margin-bottom: 8px;
+}
+
+/* Section 4 */
+.workflow-section {
+    margin: 0 0;
+    padding: 0px 0px;
+}
+
+/* Workflow Section Title */
+.workflow-section h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #3d3d3b;
+    margin-bottom: 35px;
+}
+
+/* Workflow container styling */
+.workflow-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin: 0px 10px;
+}
+
+/* each card styling for workflow */
+.workflow-card {
+    background-color: #95978a;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* hover effect for workflow card */
+.workflow-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(62, 62, 59, 0.15);
+}
+
+/* span and title alignment in each workflow card */
+.workflow-heading {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* span numbers styling in each workflow card */
+.workflow-card span {
+    background-color: #3d3d3b;
+    border-radius: 50%;
+    color: #f3efe4;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 8px 8px;
+}
+
+/* Workflow title styling */
+.workflow-card h3 {
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+/* Workflow description styling */
+.workflow-card p {
+    margin-top: 20px;
+    line-height: 1.2;
+}
+
+/* Section 5 */
+.faq-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 0px 20px;
+    color: #3d3d3b;
+}
+
+/* each box styling */
+.faq-item {
+    background-color: white;
+    border: 1px solid #D5D0C5;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* title in each box styling */
+.faq-item h3 {
+    padding-bottom: 10px;
+}
+
+.faq-item p {
+    line-height: 1.2;
+}
+
+/* Back-to-home button styling */
+.back-to-home-button {
+    text-align: center;
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    background-color: #b6693b;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect on back-to-home-button */
+.back-to-home-button:hover {
+    background-color: #914924;
+}
+
+
+
+/* back to top button */
+/* Creates a Fixed Button at the Bottom-Right Corner to return to the Top */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 120px;
+    height: 40px;
+    background-color: #333333; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px; 
+    font-weight: bold;
+    border-radius: 3px;
+    text-decoration: none;
+    z-index: 999;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.back-to-top:hover {
+    transform: translateY(-4px);
+}
