@@ -1,83 +1,137 @@
 body {
-  background-color: #f5f5f5;
+    background-color: #f3efe4;
+    font-family: Arial, sans-serif;
 }
-
+.navbar {
+    background-color: #3d3d3b;
+    min-height: 100px;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.logo-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+.logo-brand h2 {
+    color: #f3efe4;
+    font-size: 25px;
+}
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+.navbar ul li a {
+    color: #f3efe4;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #c4aa8f;
+}
 .hero {
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("../assets/images/about/banner.jpg");
-
-  background-size: cover;
-  background-position: center;
-
-  color: white;
-  text-align: center;
-
-  padding: 120px 20px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../assets/images/about/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 350px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
 }
-
 .hero h1 {
-  font-size: 48px;
-  margin-bottom: 15px;
+    font-size: 48px;
+    margin-bottom: 15px;
 }
-
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 750px;
+}
 .about-content {
-  max-width: 1000px;
-  margin: 40px auto;
-  padding: 30px;
-
-  background: white;
-  border-radius: 15px;
-
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 1100px;
+    margin: 50px auto 30px;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
-
+.about-content h2,
+.box h2,
+.advantages h2 {
+    color: #3d3d3b;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.about-content p,
+.box p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
 .vision-mission {
-  display: flex;
-  gap: 20px;
-
-  max-width: 1000px;
-  margin: 30px auto;
+    display: flex;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
 }
-
 .box {
-  flex: 1;
-
-  background: white;
-  padding: 25px;
-
-  border-radius: 15px;
-
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
-
+.box ul,
+.advantages ul {
+    padding-left: 22px;
+}
+.box li,
+.advantages li {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
 .advantages {
-  max-width: 1000px;
-  margin: 30px auto;
-
-  background: white;
-
-  padding: 30px;
-  border-radius: 15px;
-
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 1100px;
+    margin: 30px auto 50px;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
-
-.advantages li,
-.box li {
-  margin-bottom: 10px;
+footer {
+    background-color: #3d3d3b;
+    color: #f3efe4;
+    text-align: center;
+    padding: 30px 20px;
 }
-.vision-mission {
-  display: flex;
-  gap: 20px;
-  max-width: 1000px;
-  margin: 30px auto;
+footer h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
 }
-
-.box {
-  flex: 1;
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+footer p {
+    color: #d6d2c8;
+    font-size: 14px;
+    line-height: 1.8;
 }

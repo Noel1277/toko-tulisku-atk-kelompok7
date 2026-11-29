@@ -1,0 +1,130 @@
+.contact {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #f3efe4;
+}
+
+.contact h2 {
+    color: #3d3d3b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-pembuka {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid #b6693b;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.contact-card h3 {
+    color: #914924;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.contact-form {
+    padding: 60px 40px;
+    background-color: #95978a;
+    text-align: center;
+}
+
+.contact-form h2 {
+    color: #f3efe4;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.contact-form > p {
+    color: #f3efe4;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.contact-form label {
+    color: #f3efe4;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 13px;
+    border: 1px solid #d5d0c5;
+    border-radius: 5px;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #b6693b;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #b6693b;
+    color: #f3efe4;
+    border: none;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #914924;
+}
+
+.header-link li a.active {
+    color: #c4aa8f;
+    font-weight: bold;
+}
+body {
+    padding-top: 107px;
+}
