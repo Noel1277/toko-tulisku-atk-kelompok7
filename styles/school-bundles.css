@@ -60,7 +60,7 @@ body {
 }
 
 main {
-    max-width: 1200px;
+    max-width: 1050px;
     margin: 35px auto;
     padding: 0 20px;
 }
@@ -73,9 +73,9 @@ main {
     align-items: start; 
     background-color: #3d3d3b;
     color: white;
-    padding: 20px 30px 30px 30px; 
+    padding: 20px 25px;
+    margin-bottom: 25px;
     border-radius: 20px;
-    margin-bottom: 30px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -154,10 +154,10 @@ main {
 }
 
 .bundle-image img {
-    width: 100%;
-    height: auto;
+    width: 90%;
+    max-height: 420px;
+    object-fit: contain;
     border-radius: 15px;
-    align-self: start;
 }
 
 .more-button a {
@@ -249,8 +249,6 @@ main {
 .back-to-home-button:hover {
     background-color: #914924;
 }
-
-
 
 /* back to top button */
 /* Creates a Fixed Button at the Bottom-Right Corner to return to the Top */
