@@ -11,8 +11,6 @@ body {
     line-height: 1.5;
 }
 
-
-
 .school-bundles-hero {
     min-height: 350px;
     background-image: url('../assets/images/hero/school-bundles-banner.jpg');
@@ -44,20 +42,23 @@ body {
 }
 
 .hero-title {
-    font-size: 40px;
-    font-weight: 600;
-    line-height: 1.5;
-    color: #3d3d3b;
-    margin-bottom: 10px;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #FAF4EE;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
 }
 
 .hero-description {
-    color: #3d3d3b;
+    background-color: #3d3d3b;
+    border-radius: 20px;
+    padding: 5px 10px;
+    color: #FAF4EE;
     font-size: 20px;
-    max-width: 380px;
 }
 
-/* Main content */
 main {
     max-width: 1200px;
     margin: 35px auto;
@@ -68,29 +69,24 @@ main {
 .second-package {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px 40px;
-    align-items: center;
+    gap: 15px 30px;
+    align-items: start; 
     background-color: #3d3d3b;
     color: white;
-    padding: 40px;
+    padding: 20px 30px 30px 30px; 
     border-radius: 20px;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* hover effect */
 .first-package:hover,
 .second-package:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
-
-/* for the Grid area  */
 .first-package {
-    grid-template-areas: 
-        "left image"
-        "btn image";
+    grid-template-areas: "left image";
 }
 
 .first-package .left-section {
@@ -104,14 +100,8 @@ main {
     grid-area: image; 
 }
 
-.first-package .more-button { 
-    grid-area: btn; 
-}
-
 .second-package {
-    grid-template-areas: 
-        "image right"
-        "image btn";
+    grid-template-areas: "image right";
 }
 
 .second-package .bundle-image { 
@@ -125,23 +115,17 @@ main {
     gap: 15px;
 }
 
-.second-package .more-button { 
-    grid-area: btn; 
-}
-
-/* inside package styling */
 .first-package h3,
 .second-package h3 {
     font-size: 28px;
     background-color: #9c6c44;
     color: white;
-    padding: 10px 20px;
+    padding: 8px 18px;
     border-radius: 30px;
     display: inline-block;
     width: fit-content;
-    margin-bottom: 5px;
+    margin-bottom: 2px;
 }
-
 
 .bundle-list ul {
     list-style: none;
@@ -164,12 +148,17 @@ main {
     color: #9c6c44;
 }
 
+.bundle-image {
+    display: flex;
+    justify-content: center;
+}
+
 .bundle-image img {
     width: 100%;
     height: auto;
     border-radius: 15px;
+    align-self: start;
 }
-
 
 .more-button a {
     display: inline-block;
@@ -184,4 +173,87 @@ main {
 
 .more-button a:hover {
     background-color: #825837;
+}
+
+.why-section {
+    padding: 20px;
+    background-color: #95978a;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.why-section h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.why-grid {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.why-card {
+    flex: 1 1 200px;
+    padding: 35px 20px;
+    background-color: #3d3d3b;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s ease;
+    color: white;
+}
+
+.why-card:hover {
+    transform: translateY(-5px);
+}
+
+.why-card i {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.why-title {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.why-desc {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* back to top button */
+/* Creates a Fixed Button at the Bottom-Right Corner to return to the Top */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 120px;
+    height: 40px;
+    background-color: #333333; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px; 
+    font-weight: bold;
+    border-radius: 3px;
+    text-decoration: none;
+    z-index: 999;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.back-to-top:hover {
+    transform: translateY(-4px);
 }
