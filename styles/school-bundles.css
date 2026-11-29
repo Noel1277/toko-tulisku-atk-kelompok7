@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F0E6;
+    color: #443A33;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+
+
+.school-bundles-hero {
+    min-height: 350px;
+    background-image: url('../assets/images/hero/school-bundles-banner.jpg');
+    background-size: cover;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.school-bundles-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(62, 62, 59, 0.2);
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 450px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #3d3d3b;
+    margin-bottom: 10px;
+}
+
+.hero-description {
+    color: #3d3d3b;
+    font-size: 20px;
+    max-width: 380px;
+}
+
+/* Main content */
+main {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.first-package,
+.second-package {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+    align-items: center;
+    background-color: #3d3d3b;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* hover effect */
+.first-package:hover,
+.second-package:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* for the Grid area  */
+.first-package {
+    grid-template-areas: 
+        "left image"
+        "btn image";
+}
+
+.first-package .left-section {
+    grid-area: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.first-package .bundle-image { 
+    grid-area: image; 
+}
+
+.first-package .more-button { 
+    grid-area: btn; 
+}
+
+.second-package {
+    grid-template-areas: 
+        "image right"
+        "image btn";
+}
+
+.second-package .bundle-image { 
+    grid-area: image; 
+}
+
+.second-package .right-section {
+    grid-area: right;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.second-package .more-button { 
+    grid-area: btn; 
+}
+
+/* inside package styling */
+.first-package h3,
+.second-package h3 {
+    font-size: 28px;
+    background-color: #9c6c44;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    display: inline-block;
+    width: fit-content;
+    margin-bottom: 5px;
+}
+
+
+.bundle-list ul {
+    list-style: none;
+    background-color: #FAF4EE;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #E6D5C3;
+}
+
+.bundle-list li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #3d3d3b;
+}
+
+.bundle-list li i {
+    color: #9c6c44;
+}
+
+.bundle-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+
+.more-button a {
+    display: inline-block;
+    background-color: #9c6c44;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.more-button a:hover {
+    background-color: #825837;
+}
