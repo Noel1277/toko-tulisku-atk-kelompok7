@@ -2,20 +2,27 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 .pricing-intro {
-  padding: 130px 80px 10px 80px;
+  margin: 0 80px;
+  padding: 130px 0 24px 0;
   text-align: left;
-  max-width: 850px;
+  border-bottom: 2px solid #d5d0c5;
 }
 .pricing-intro h1 {
-  font-size: 40px;
+  font-size: 36px;
   font-weight: 700;
   color: #3d3d3b;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 .pricing-intro p {
   font-size: 16px;
   line-height: 1.5;
   color: #555550;
+  max-width: 700px;
+}
+.service-title,
+.service-subtitle {
+  text-align: left;
+  margin-left: 0;
 }
 .service-title {
   text-align: center;
